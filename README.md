@@ -1,12 +1,12 @@
-# Fluxo Comando
+# Maestro
 
 **Voice assistant for Windows: press a button, speak, and it plans and runs the actions — always asking before it acts.**
 
 _Assistente de voz para o Windows: aperta um botão, fala, e ele planeja e executa as ações, sempre perguntando antes._
 
-![Fluxo Comando](prints/fluxo-comando-desktop.png)
+![Maestro](prints/fluxo-comando-desktop.png)
 
-> Screenshot is an illustrative scene of a multi-step request.
+> Formerly "Fluxo Comando". Screenshot is an illustrative scene of a multi-step request.
 
 ## What it does
 
